@@ -1,0 +1,61 @@
+/* የጀርባው ቀለምና ዲዛይን */
+.login-body {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ዲዛይን ያደረግከው ዋናው ሳጥን */
+.login-card {
+    background-color: #e8f1fc; /* ያንተ ሰማያዊ መደብ */
+    width: 350px;
+    padding: 40px;
+    border-radius: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border: 1px solid #d0e0f5;
+}
+
+.logo-circle {
+    width: 70px;
+    height: 70px;
+    background-color: #4a90e2; /* የሎጎው ቀለም */
+    border-radius: 50%;
+    margin: 0 auto 20px;
+}
+
+h2 {
+    color: #1e4b99;
+    margin-bottom: 30px;
+    font-size: 22px;
+}
+
+/* የኢንፑት ሳጥኖች */
+input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    outline: none;
+    box-sizing: border-box; /* ሳጥኑ እንዳይሰፋ */
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* ያንተ የሎግኢን በተን */
+.login-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(to bottom, #1e4b99, #0a1f44);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
